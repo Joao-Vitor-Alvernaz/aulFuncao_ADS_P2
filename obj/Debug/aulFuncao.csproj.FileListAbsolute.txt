@@ -1,0 +1,8 @@
+C:\Users\Vitor\Desktop\Programacao\aulFuncao\bin\Debug\aulFuncao.exe.config
+C:\Users\Vitor\Desktop\Programacao\aulFuncao\bin\Debug\aulFuncao.exe
+C:\Users\Vitor\Desktop\Programacao\aulFuncao\bin\Debug\aulFuncao.pdb
+C:\Users\Vitor\Desktop\Programacao\aulFuncao\obj\Debug\aulFuncao.csproj.AssemblyReference.cache
+C:\Users\Vitor\Desktop\Programacao\aulFuncao\obj\Debug\aulFuncao.csproj.CoreCompileInputs.cache
+C:\Users\Vitor\Desktop\Programacao\aulFuncao\obj\Debug\aulFuncao.exe
+C:\Users\Vitor\Desktop\Programacao\aulFuncao\obj\Debug\aulFuncao.pdb
+C:\Users\Vitor\Desktop\Programacao\aulFuncao\obj\Debug\aulFuncao.exe.config
